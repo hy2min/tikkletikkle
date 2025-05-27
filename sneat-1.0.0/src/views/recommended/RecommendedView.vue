@@ -5,6 +5,7 @@
         💡 추천 상품 보기
       </VCardTitle>
 
+      <!-- 버튼 그룹: 크기 조정 + 선택 안 된 상태 허용 -->
       <div class="d-flex justify-center flex-wrap gap-2 mb-6">
         <VBtn
           v-for="type in ['highrate', 'bank', 'random']"
@@ -17,6 +18,7 @@
         </VBtn>
       </div>
 
+      <!-- 추천 상품 카드: 한 줄에 하나 -->
       <VRow v-if="recommended.length" class="mt-4" justify="center">
         <VCol
           v-for="product in recommended"
@@ -38,10 +40,12 @@
         </VCol>
       </VRow>
 
+      <!-- 선택 전 안내 -->
       <p v-if="!selectedType" class="text-center text-grey mt-6">
         추천 조건을 선택해주세요.
       </p>
 
+      <!-- 데이터 없음 -->
       <p v-if="selectedType && !recommended.length" class="text-center text-grey mt-6">
         추천 결과가 없습니다.
       </p>
@@ -65,7 +69,7 @@ const labelMap = {
 const onSelect = async (type) => {
   selectedType.value = type
   try {
-    const res = await axios.get(`/api/recommend/?type=${type}`)
+    const res = await axios.get(`http://localhost:8000/api/recommend/?type=${type}`)
     recommended.value = res.data
   } catch (err) {
     console.error('추천 상품 불러오기 실패:', err)

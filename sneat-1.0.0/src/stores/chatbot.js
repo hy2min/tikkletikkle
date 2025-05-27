@@ -4,7 +4,7 @@ import axios from "axios";
 import { useRouter } from "vue-router";
 
 export const useChatbotStore = defineStore('chatbot', () => {
-    const BASE_URL = '/api/chatbot/'
+    const BASE_URL = 'http://127.0.0.1:8000/api/chatbot/'
     const messages = ref([])
     const loading = ref(false)
     const router = useRouter()

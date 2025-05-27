@@ -16,11 +16,13 @@ class YoutubeListCreateView(generics.GenericAPIView):
         user = request.user
         videos = user.saved_video.all().order_by('-id')
 
+        # 페이지네이션 적용
         page = self.paginate_queryset(videos)
         if page is not None:
             serializer = self.get_serializer(page, many=True)
             return self.get_paginated_response(serializer.data)
 
+        # 페이지네이션 미적용 fallback
         serializer = self.get_serializer(videos, many=True)
         return Response(serializer.data)
 
@@ -43,6 +45,7 @@ class YoutubeListCreateView(generics.GenericAPIView):
         return Response({'detail': 'Video saved successfully.'}, status=status.HTTP_201_CREATED)
 
 
+# DELETE: 저장된 영상 삭제
 class YoutubeDeleteView(generics.DestroyAPIView):
     permission_classes = [IsAuthenticated]
 

@@ -1,8 +1,8 @@
 <script setup>
 
 import { ref } from 'vue'
-import { useAuthStore } from '@/stores/auth'  
-import SocialLogin from '@/components/accounts/SocialLogin.vue'
+import { useAuthStore } from '@/stores/auth'  // ✅ auth store import
+import AuthProvider from '@/views/pages/authentication/AuthProvider.vue'
 import logo from '@/assets/images/logo.png'
 
 const form = ref({
@@ -113,7 +113,7 @@ const onSubmit = async () => {
               cols="12"
               class="text-center"
             >
-              <SocialLogin />
+              <AuthProvider />
             </VCol>
           </VRow>
         </VForm>

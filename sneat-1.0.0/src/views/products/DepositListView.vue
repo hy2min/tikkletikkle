@@ -1,7 +1,7 @@
 <template>
   <v-container class="mt-10">
     <v-row align="start" style="column-gap: 24px;">
-      
+      <!-- 🔍 좌측 필터 -->
       <v-col cols="12" md="3">
         <v-card class="pa-5" elevation="1">
           <div class="text-h6 font-weight-bold mb-4">🔍 조건 검색</div>
@@ -31,7 +31,7 @@
         </v-card>
       </v-col>
 
-      
+      <!-- 📋 우측 리스트 -->
       <v-col cols="12" md="8">
         <v-table>
           <thead>
@@ -122,7 +122,7 @@ const formattedProducts = computed(() =>
       id: p.id,
       is_liked: p.is_liked,
       fin_prdt_cd: p.fin_prdt_cd,
-      month: '202505', 
+      month: '202504', // 또는 p.dcls_month 등으로 교체 가능
       kor_co_nm: p.kor_co_nm,
       fin_prdt_nm: p.fin_prdt_nm,
       rates

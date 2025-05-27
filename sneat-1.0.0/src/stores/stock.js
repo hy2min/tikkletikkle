@@ -2,7 +2,7 @@
 import { ref, computed } from 'vue'
 import { defineStore } from 'pinia'
 
-const API_BASE = ''
+const API_BASE = 'http://127.0.0.1:8000'
 
 export const useStockStore = defineStore('stock', () => {
   const selectedCode = ref('005930')

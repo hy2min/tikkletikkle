@@ -131,21 +131,19 @@ const chartConfig = computed(() => {
 
 <template>
   <VCard>
-    <VCardItem>
-
-        <VSelect
-          v-if="stock.companyOptions.length"
-          v-model="stock.selectedCode"
-          :items="stock.companyOptions"
-          item-title="name"
-          item-value="code"
-          label="종목 선택"
-          dense
-          outlined
-          class="pt-3 w-25"
-        />
-
-    </VCardItem>
+<VCardItem>
+  <VSelect
+    v-if="stock.companyOptions.length"
+    v-model="stock.selectedCode"
+    :items="stock.companyOptions"
+    item-title="name"
+    item-value="code"
+    label="종목 선택"
+    dense
+    outlined
+    class="pt-3 w-25"
+  />
+</VCardItem>
 
     <VCardText>
       <div v-if="currentCompany" class="pb-3">

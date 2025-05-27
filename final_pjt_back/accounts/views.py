@@ -3,7 +3,7 @@ from rest_framework.response import Response
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated, AllowAny
 from rest_framework.authtoken.models import Token
-from rest_framework.decorators import api_view,permission_classes
+
 from django.shortcuts import get_object_or_404, redirect
 from products.serializers import DepositProductsSerializer, SavingProductsSerializer
 
@@ -90,8 +90,9 @@ def social_login_redirect_view(request):
     user = request.user
     if user.is_authenticated:
         token, _ = Token.objects.get_or_create(user=user)
-        return redirect(f'/social/callback?token={token.key}')
-    return redirect('/login')
+
+        return redirect(f'http://localhost:5173/accounts/social/callback?token={token.key}')
+    return redirect('http://localhost:5173/login')
 
 # class SocialLoginCallbackRedirectView(OAuth2CallbackView):
 #     def dispatch(self, request, *args, **kwargs):

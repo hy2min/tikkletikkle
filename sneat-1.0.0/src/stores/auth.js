@@ -8,9 +8,9 @@ export const useAuthStore = defineStore('auth', () => {
   const token = ref(null)
   const isAuthenticated = ref(false)
   const user = ref(null)
-  const BASE_URL = ''  
-
+  const BASE_URL = 'http://127.0.0.1:8000'
   const router = useRouter()
+
   const usernameExists = ref(false)
   const nicknameExists = ref(false)
 
@@ -37,21 +37,26 @@ export const useAuthStore = defineStore('auth', () => {
       alert('로그인 성공!')
       router.push('/')
     } catch (err) {
-      alert('로그인 실패: 아이디/비밀번호를 확인하세요.')
+      alert('로그인 실패: ' + '아이디/비밀번호를 확인하세요.')
     }
   }
 
   const signup = async ({ username, password1, password2, nickname }) => {
     try {
+     
       const res = await axios.post(`${BASE_URL}/dj-rest-auth/registration/`, {
         username,
         password1,
         password2,
         nickname,
       })
+      
       token.value = res.data.key
+      
       axios.defaults.headers.common['Authorization'] = `Token ${token.value}`
+    
       await fetchUser()
+     
       alert('회원가입 성공!')
       router.push('/')
     } catch (err) {
@@ -62,6 +67,7 @@ export const useAuthStore = defineStore('auth', () => {
   const logout = async () => {
     try {
       await axios.post(`${BASE_URL}/dj-rest-auth/logout/`)
+      
     } catch (err) {
       console.warn('서버 로그아웃 실패:', err)
     }
@@ -72,17 +78,17 @@ export const useAuthStore = defineStore('auth', () => {
     router.push('/')
   }
 
-  const checkUsername = async (username) => {
-    if (!username) return
-    const res = await axios.get(`${BASE_URL}/api/accounts/check-username/?username=${username}`)
-    usernameExists.value = res.data.exists
-  }
+ const checkUsername = async (username) => {
+  if (!username) return
+  const res = await axios.get(`${BASE_URL}/api/accounts/check-username/?username=${username}`)
+  usernameExists.value = res.data.exists
+}
 
-  const checkNickname = async (nickname) => {
-    if (!nickname) return
-    const res = await axios.get(`${BASE_URL}/api/accounts/check-nickname/?nickname=${nickname}`)
-    nicknameExists.value = res.data.exists
-  }
+const checkNickname = async (nickname) => {
+  if (!nickname) return
+  const res = await axios.get(`${BASE_URL}/api/accounts/check-nickname/?nickname=${nickname}`)
+  nicknameExists.value = res.data.exists
+}
 
   const updateNickname = async (newNickname) => {
   try {
@@ -94,7 +100,8 @@ export const useAuthStore = defineStore('auth', () => {
   } catch (err) {
     console.error('닉네임 수정 실패:', err)
     throw err
-  }}
+  }
+}
 
   return {
     token,

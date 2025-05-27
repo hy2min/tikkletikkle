@@ -23,11 +23,13 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-u&l&s2u0r68-ytrjxsr-8lo6y463lv3fgfzz*ogdb1jn#0zmvi'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
+
+ALLOWED_HOSTS = []
 
 CORS_ALLOWED_ORIGINS = [
-    "https://tikkle.r-e.kr",    
-    "https://3.35.208.77",
+    'http://127.0.0.1:5173',
+    'http://localhost:5173',
 ]
 
 # Application definition
@@ -137,7 +139,7 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/4.2/howto/static-files/
 
-
+STATIC_URL = 'static/'
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
@@ -173,30 +175,14 @@ AUTHENTICATION_BACKENDS = [
     'django.contrib.auth.backends.ModelBackend',
     'allauth.account.auth_backends.AuthenticationBackend',
 ]
-
+ACCOUNT_EMAIL_VERIFICATION = "none"
 SOCIALACCOUNT_AUTO_SIGNUP = True
 
-CSRF_TRUSTED_ORIGINS = [
-    "https://tikkle.r-e.kr",
-    "https://3.35.208.77",
-    "http://tikkle.r-e.kr",
-    "http://3.35.208.77",
-]
-
-ALLOWED_HOSTS = [
-    "3.35.208.77",
-    "tikkle.r-e.kr",
-]
-STATIC_URL = '/static/'
-STATIC_ROOT = BASE_DIR / 'staticfiles'
-
-LOGIN_REDIRECT_URL = '/api/accounts/social/login/redirect/' # 또는 '/home/', '/dashboard/' 등 원하는 경로
+LOGIN_REDIRECT_URL = 'http://localhost:8000/api/accounts/social/login/redirect/' # 또는 '/home/', '/dashboard/' 등 원하는 경로
 
 # 로그아웃 후 리디렉션 경로
-LOGOUT_REDIRECT_URL = '/'
+LOGOUT_REDIRECT_URL = 'http://localhost:5173/'
 
 ACCOUNT_EMAIL_VERIFICATION = 'none'
 SOCIALACCOUNT_LOGIN_ON_GET = True
 ACCOUNT_LOGOUT_ON_GET = True 
-
-SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')

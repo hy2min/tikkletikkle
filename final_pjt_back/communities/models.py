@@ -7,6 +7,8 @@ class Post(models.Model):
     title = models.CharField(max_length=30)
     content = models.TextField()
     created_at = models.DateTimeField(auto_now_add=True)
+    tag = models.TextField()
+    category = models.CharField(max_length=30)
 
 class Comment(models.Model):
     post = models.ForeignKey(Post, on_delete=models.CASCADE)

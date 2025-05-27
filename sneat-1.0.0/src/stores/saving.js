@@ -4,7 +4,7 @@ import { ref } from 'vue'
 import axios from 'axios'
 
 export const useSavingStore = defineStore('saving', () => {
-  const BASE_URL = '/api'
+  const BASE_URL = 'http://127.0.0.1:8000/api'
   const savings = ref([])
   const selectedSaving = ref(null)
 

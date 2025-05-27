@@ -44,7 +44,7 @@ export const useYoutubeDetailStore = defineStore('youtubeDetail', () => {
 
   const updateIsLaterVideo = async () => {
     try {
-      const response = await axios.get('/api/youtube/')
+      const response = await axios.get('http://127.0.0.1:8000/api/youtube/')
       const savedIds = response.data.results.map(v => v.videoid)
       isLaterVideo.value = savedIds.includes(video.value.videoId)
     } catch (error) {
@@ -54,7 +54,7 @@ export const useYoutubeDetailStore = defineStore('youtubeDetail', () => {
 
   const registerLaterVideo = async () => {
     try {
-      await axios.post('/api/youtube/save/', {
+      await axios.post('http://127.0.0.1:8000/api/youtube/save/', {
         videoid: video.value.videoId,
         title: video.value.title,
         thumbnails: video.value.thumbnails,
@@ -68,7 +68,7 @@ export const useYoutubeDetailStore = defineStore('youtubeDetail', () => {
 
   const unregisterLaterVideo = async () => {
     try {
-      await axios.delete(`/api/youtube/${video.value.videoId}/`)
+      await axios.delete(`http://127.0.0.1:8000/api/youtube/${video.value.videoId}/`)
       isLaterVideo.value = false
     } catch (error) {
       console.error('동영상 삭제 실패:', error)
@@ -78,7 +78,7 @@ export const useYoutubeDetailStore = defineStore('youtubeDetail', () => {
   const fetchSavedVideoDetails = async () => {
     isLoading.value = true
     try {
-      const response = await axios.get('/api/youtube/')
+      const response = await axios.get('http://127.0.0.1:8000/api/youtube/')
       videoList.value = response.data.map(item => ({
         videoId: item.videoid,
         title: item.title,

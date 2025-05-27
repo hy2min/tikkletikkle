@@ -30,7 +30,7 @@ import { useCommunityStore } from '@/stores/community'
 import { computed } from 'vue'
 
 const props = defineProps({
-  comment: Object,
+  comment: Object
 })
 
 const emit = defineEmits(['deleted'])

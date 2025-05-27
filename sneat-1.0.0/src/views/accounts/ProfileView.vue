@@ -35,6 +35,7 @@
       </VCardTitle>
       <SavingLikeList :items="savingLikes" />
 
+
   </VContainer>
 </template>
 
@@ -60,7 +61,7 @@ onMounted(() => {
 
 axios({
   method:'GET',
-  url: '/api/accounts/profile/like/'
+  url: 'http://localhost:8000/api/accounts/profile/like/'
 })
 .then(res => {
   depositLikes.value = res.data.deposit_likes

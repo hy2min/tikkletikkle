@@ -8,13 +8,13 @@ const authProviders = [
     icon: 'bxl-github',
     color: '#272727',
     colorInDark: '#fff',
-    url: '/accounts/github/login/',
+    url: 'http://localhost:8000/accounts/github/login/',
   },
   {
     icon: 'bxl-google',
     color: '#db4437',
     colorInDark: '#db4437',
-    url: '/accounts/google/login/',
+    url: 'http://localhost:8000/accounts/google/login/',
   },
 ]
 

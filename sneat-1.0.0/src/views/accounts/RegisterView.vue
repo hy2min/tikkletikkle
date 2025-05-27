@@ -2,8 +2,10 @@
 import { ref, computed } from 'vue'
 import { useAuthStore } from '@/stores/auth'  
 import { useRouter } from 'vue-router'
-import SocialLogin from '@/components/accounts/SocialLogin.vue'
+import AuthProvider from '@/views/pages/authentication/AuthProvider.vue'
 import logo from '@/assets/images/logo.png'
+
+import axios from 'axios'
 
 const auth = useAuthStore()
 const router = useRouter()
@@ -146,7 +148,7 @@ const onSubmit = async () => {
             </VCol>
 
             <VCol cols="12" class="text-center">
-              <SocialLogin />
+              <AuthProvider />
             </VCol>
           </VRow>
         </VForm>

@@ -1,6 +1,6 @@
 <template>
   <VContainer class="py-10 px-4 bg-background text-primary" style="max-width: 1200px">
-    
+    <!-- Hero Section -->
     <VRow justify="center" align="center" class="mb-10 text-center">
       <VCol cols="12">
         <VImg
@@ -18,6 +18,7 @@
       </VCol>
     </VRow>
 
+    <!-- 기능 카드 Section -->
     <VRow>
       <VCol
         v-for="card in cards"

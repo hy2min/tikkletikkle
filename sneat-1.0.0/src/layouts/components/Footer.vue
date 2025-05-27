@@ -23,8 +23,9 @@
 
       <!-- 오른쪽 -->
       <v-col cols="12" sm="4" class="footer-text text-end d-flex justify-end gap-4">
-        <a href="https://github.com/hy2min/ssafy_final" class="footer-link">GitHub</a>
-        <a href="https://edu.ssafy.com/edu/main/index.do" class="footer-link">SSAFY</a>
+        <a href="#" class="footer-link">GitHub</a>
+        <a href="#" class="footer-link">Docs</a>
+        <a href="#" class="footer-link">SSAFY</a>
       </v-col>
     </v-row>
   </v-container>

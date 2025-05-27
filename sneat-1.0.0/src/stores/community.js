@@ -3,10 +3,12 @@ import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import axios from 'axios'
 
+
+
 export const useCommunityStore = defineStore('community', () => {
   const posts = ref([])
   const post = ref(null)
-  const BASE_URL = ''
+  const BASE_URL = 'http://127.0.0.1:8000'
 
   const currentPage = ref(1)
   const totalCount = ref(0)

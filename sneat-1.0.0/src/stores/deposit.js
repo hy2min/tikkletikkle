@@ -4,7 +4,7 @@ import { ref } from 'vue'
 import axios from 'axios'
 
 export const useDepositStore = defineStore('deposit', () => {
-  const BASE_URL = '/api'
+  const BASE_URL = 'http://127.0.0.1:8000/api'
   const deposits = ref([])
   const selectedDeposit = ref(null)
 

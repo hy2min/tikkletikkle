@@ -48,7 +48,7 @@ const router = createRouter({
       component:()=>import('@/views/youtube/YouTubeDetailView.vue')
     },
     {
-      path: '/social/callback',
+      path: '/accounts/social/callback',
       name: 'SocialCallback',
       component: () => import('@/views/accounts/SocialCallBack.vue')
     },

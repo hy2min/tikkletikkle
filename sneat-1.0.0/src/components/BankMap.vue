@@ -159,6 +159,7 @@ const getDirections = async (destLat, destLng) => {
 onMounted(async () => {
   const { data } = await axios.get('/data.json')
   store.setData(data)
+
   const script = document.createElement('script')
   script.src = `//dapi.kakao.com/v2/maps/sdk.js?appkey=${store.API_KEY}&autoload=false&libraries=services`
   script.onload = () => {

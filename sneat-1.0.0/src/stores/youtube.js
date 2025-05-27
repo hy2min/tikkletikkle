@@ -12,12 +12,10 @@ export const useYoutubeStore = defineStore('youtube', () => {
   const word = ref('');
   const isLoading = ref(false);
   const error = ref(null);
-  const BASE_URL = ''
-  
-  const currentPage = ref(1)
+  const BASE_URL = 'http://127.0.0.1:8000'
+ const currentPage = ref(1)
   const totalCount = ref(0)
   const itemsPerPage = 10
-
   const getVideos = async (userInput) => {
     word.value = userInput;
     isLoading.value = true;

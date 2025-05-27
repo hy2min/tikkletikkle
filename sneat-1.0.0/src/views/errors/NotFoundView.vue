@@ -1,5 +1,5 @@
 <script setup>
-
+import ErrorHeader from '@/components/ErrorHeader.vue'
 import misc404 from '@images/pages/404.png'
 </script>
 
@@ -10,7 +10,7 @@ import misc404 from '@images/pages/404.png'
       error-title="없는 페이지입니다.⚠️"
     />
 
-    
+    <!-- 👉 Image -->
     <div class="misc-avatar w-100 text-center">
       <VImg
         :src="misc404"

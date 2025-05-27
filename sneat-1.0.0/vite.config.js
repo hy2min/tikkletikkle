@@ -36,6 +36,17 @@ export default defineConfig({
   define: { 'process.env': {} ,
   __VUE_PROD_HYDRATION_MISMATCH_DETAILS__: false
 },
+
+ server: {
+    proxy: {
+      '/api': {
+        target: 'http://127.0.0.1:8000',
+        changeOrigin: true,
+        rewrite: path => path.replace(/^\/api/, '/api'),
+      },
+    },
+  },
+
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
