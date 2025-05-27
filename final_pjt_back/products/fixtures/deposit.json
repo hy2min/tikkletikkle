@@ -1,0 +1,702 @@
+[
+  {
+    "model": "products.depositproducts",
+    "pk": 1000,
+    "fields": {
+      "fin_prdt_cd": "DEP0001",
+      "kor_co_nm": "카카오뱅크",
+      "fin_prdt_nm": "예금 상품 1",
+      "join_way": "모바일",
+      "join_member": "법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "주의사항 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1001,
+    "fields": {
+      "fin_prdt_cd": "DEP0002",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 2",
+      "join_way": "모바일",
+      "join_member": "개인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1002,
+    "fields": {
+      "fin_prdt_cd": "DEP0003",
+      "kor_co_nm": "토스뱅크",
+      "fin_prdt_nm": "예금 상품 3",
+      "join_way": "영업점",
+      "join_member": "법인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1003,
+    "fields": {
+      "fin_prdt_cd": "DEP0004",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 4",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1004,
+    "fields": {
+      "fin_prdt_cd": "DEP0005",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 5",
+      "join_way": "모바일",
+      "join_member": "법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1005,
+    "fields": {
+      "fin_prdt_cd": "DEP0006",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 6",
+      "join_way": "영업점",
+      "join_member": "개인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1006,
+    "fields": {
+      "fin_prdt_cd": "DEP0007",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 7",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1007,
+    "fields": {
+      "fin_prdt_cd": "DEP0008",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 8",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1008,
+    "fields": {
+      "fin_prdt_cd": "DEP0009",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 9",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1009,
+    "fields": {
+      "fin_prdt_cd": "DEP0010",
+      "kor_co_nm": "토스뱅크",
+      "fin_prdt_nm": "예금 상품 10",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "주의사항 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1010,
+    "fields": {
+      "fin_prdt_cd": "DEP0011",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 11",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1011,
+    "fields": {
+      "fin_prdt_cd": "DEP0012",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 12",
+      "join_way": "영업점",
+      "join_member": "법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1012,
+    "fields": {
+      "fin_prdt_cd": "DEP0013",
+      "kor_co_nm": "토스뱅크",
+      "fin_prdt_nm": "예금 상품 13",
+      "join_way": "영업점",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1013,
+    "fields": {
+      "fin_prdt_cd": "DEP0014",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 14",
+      "join_way": "인터넷",
+      "join_member": "법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1014,
+    "fields": {
+      "fin_prdt_cd": "DEP0015",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 15",
+      "join_way": "인터넷",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "주의사항 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1015,
+    "fields": {
+      "fin_prdt_cd": "DEP0016",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 16",
+      "join_way": "모바일",
+      "join_member": "법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1016,
+    "fields": {
+      "fin_prdt_cd": "DEP0017",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 17",
+      "join_way": "모바일",
+      "join_member": "개인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1017,
+    "fields": {
+      "fin_prdt_cd": "DEP0018",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 18",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "주의사항 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1018,
+    "fields": {
+      "fin_prdt_cd": "DEP0019",
+      "kor_co_nm": "토스뱅크",
+      "fin_prdt_nm": "예금 상품 19",
+      "join_way": "모바일",
+      "join_member": "개인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1019,
+    "fields": {
+      "fin_prdt_cd": "DEP0020",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 20",
+      "join_way": "영업점",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1020,
+    "fields": {
+      "fin_prdt_cd": "DEP0021",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 21",
+      "join_way": "영업점",
+      "join_member": "법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1021,
+    "fields": {
+      "fin_prdt_cd": "DEP0022",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 22",
+      "join_way": "인터넷",
+      "join_member": "법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "주의사항 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1022,
+    "fields": {
+      "fin_prdt_cd": "DEP0023",
+      "kor_co_nm": "토스뱅크",
+      "fin_prdt_nm": "예금 상품 23",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1023,
+    "fields": {
+      "fin_prdt_cd": "DEP0024",
+      "kor_co_nm": "토스뱅크",
+      "fin_prdt_nm": "예금 상품 24",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1024,
+    "fields": {
+      "fin_prdt_cd": "DEP0025",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 25",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1025,
+    "fields": {
+      "fin_prdt_cd": "DEP0026",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 26",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "주의사항 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1026,
+    "fields": {
+      "fin_prdt_cd": "DEP0027",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 27",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "주의사항 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1027,
+    "fields": {
+      "fin_prdt_cd": "DEP0028",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 28",
+      "join_way": "인터넷",
+      "join_member": "법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1028,
+    "fields": {
+      "fin_prdt_cd": "DEP0029",
+      "kor_co_nm": "카카오뱅크",
+      "fin_prdt_nm": "예금 상품 29",
+      "join_way": "영업점",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1029,
+    "fields": {
+      "fin_prdt_cd": "DEP0030",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 30",
+      "join_way": "모바일",
+      "join_member": "개인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1030,
+    "fields": {
+      "fin_prdt_cd": "DEP0031",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 31",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1031,
+    "fields": {
+      "fin_prdt_cd": "DEP0032",
+      "kor_co_nm": "토스뱅크",
+      "fin_prdt_nm": "예금 상품 32",
+      "join_way": "모바일",
+      "join_member": "개인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "주의사항 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1032,
+    "fields": {
+      "fin_prdt_cd": "DEP0033",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 33",
+      "join_way": "인터넷",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1033,
+    "fields": {
+      "fin_prdt_cd": "DEP0034",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 34",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1034,
+    "fields": {
+      "fin_prdt_cd": "DEP0035",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 35",
+      "join_way": "영업점",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1035,
+    "fields": {
+      "fin_prdt_cd": "DEP0036",
+      "kor_co_nm": "카카오뱅크",
+      "fin_prdt_nm": "예금 상품 36",
+      "join_way": "모바일",
+      "join_member": "개인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1036,
+    "fields": {
+      "fin_prdt_cd": "DEP0037",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 37",
+      "join_way": "모바일",
+      "join_member": "개인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1037,
+    "fields": {
+      "fin_prdt_cd": "DEP0038",
+      "kor_co_nm": "카카오뱅크",
+      "fin_prdt_nm": "예금 상품 38",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "주의사항 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1038,
+    "fields": {
+      "fin_prdt_cd": "DEP0039",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 39",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1039,
+    "fields": {
+      "fin_prdt_cd": "DEP0040",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 40",
+      "join_way": "영업점",
+      "join_member": "개인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1040,
+    "fields": {
+      "fin_prdt_cd": "DEP0041",
+      "kor_co_nm": "카카오뱅크",
+      "fin_prdt_nm": "예금 상품 41",
+      "join_way": "영업점",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1041,
+    "fields": {
+      "fin_prdt_cd": "DEP0042",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 42",
+      "join_way": "모바일",
+      "join_member": "개인 및 법인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "주의사항 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1042,
+    "fields": {
+      "fin_prdt_cd": "DEP0043",
+      "kor_co_nm": "토스뱅크",
+      "fin_prdt_nm": "예금 상품 43",
+      "join_way": "영업점",
+      "join_member": "법인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "주의사항 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1043,
+    "fields": {
+      "fin_prdt_cd": "DEP0044",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 44",
+      "join_way": "모바일",
+      "join_member": "법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1044,
+    "fields": {
+      "fin_prdt_cd": "DEP0045",
+      "kor_co_nm": "우리은행",
+      "fin_prdt_nm": "예금 상품 45",
+      "join_way": "영업점",
+      "join_member": "개인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 1
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1045,
+    "fields": {
+      "fin_prdt_cd": "DEP0046",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 46",
+      "join_way": "인터넷",
+      "join_member": "법인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1046,
+    "fields": {
+      "fin_prdt_cd": "DEP0047",
+      "kor_co_nm": "카카오뱅크",
+      "fin_prdt_nm": "예금 상품 47",
+      "join_way": "영업점",
+      "join_member": "법인",
+      "spcl_cnd": "우대 조건 있음",
+      "etc_note": "만기 해지 가능",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1047,
+    "fields": {
+      "fin_prdt_cd": "DEP0048",
+      "kor_co_nm": "국민은행",
+      "fin_prdt_nm": "예금 상품 48",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 2
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1048,
+    "fields": {
+      "fin_prdt_cd": "DEP0049",
+      "kor_co_nm": "신한은행",
+      "fin_prdt_nm": "예금 상품 49",
+      "join_way": "모바일",
+      "join_member": "법인",
+      "spcl_cnd": "해당 없음",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 3
+    }
+  },
+  {
+    "model": "products.depositproducts",
+    "pk": 1049,
+    "fields": {
+      "fin_prdt_cd": "DEP0050",
+      "kor_co_nm": "카카오뱅크",
+      "fin_prdt_nm": "예금 상품 50",
+      "join_way": "인터넷",
+      "join_member": "개인",
+      "spcl_cnd": "장기 가입 시 우대",
+      "etc_note": "중도 해지 시 이자 없음",
+      "join_deny": 2
+    }
+  }
+]

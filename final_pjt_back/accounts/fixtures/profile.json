@@ -1,0 +1,122 @@
+[
+  {
+    "model": "accounts.profile",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "preferred_bank": "카카오뱅크",
+      "risk_type": "공격형",
+      "age": 38,
+      "asset": 25583265,
+      "salary": 4080784
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "preferred_bank": "토스뱅크",
+      "risk_type": "중립형",
+      "age": 52,
+      "asset": 38162355,
+      "salary": 6016524
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 3,
+    "fields": {
+      "user": 3,
+      "preferred_bank": "KB국민은행",
+      "risk_type": "안전형",
+      "age": 20,
+      "asset": 20695213,
+      "salary": 8524037
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 4,
+    "fields": {
+      "user": 4,
+      "preferred_bank": "KB국민은행",
+      "risk_type": "중립형",
+      "age": 45,
+      "asset": 2618092,
+      "salary": 9952459
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 5,
+    "fields": {
+      "user": 5,
+      "preferred_bank": "토스뱅크",
+      "risk_type": "공격형",
+      "age": 33,
+      "asset": 16930859,
+      "salary": 4596234
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 7,
+    "fields": {
+      "user": 7,
+      "preferred_bank": "토스뱅크",
+      "risk_type": "중립형",
+      "age": 42,
+      "asset": 35188419,
+      "salary": 4763651
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 8,
+    "fields": {
+      "user": 8,
+      "preferred_bank": "카카오뱅크",
+      "risk_type": "공격형",
+      "age": 44,
+      "asset": 65285886,
+      "salary": 3906768
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 9,
+    "fields": {
+      "user": 9,
+      "preferred_bank": "신한은행",
+      "risk_type": "공격형",
+      "age": 45,
+      "asset": 60725615,
+      "salary": 8228747
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 10,
+    "fields": {
+      "user": 10,
+      "preferred_bank": "KB국민은행",
+      "risk_type": "중립형",
+      "age": 37,
+      "asset": 54689793,
+      "salary": 8077971
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 11,
+    "fields": {
+      "user": 11,
+      "preferred_bank": "토스뱅크",
+      "risk_type": "안전형",
+      "age": 48,
+      "asset": 33614435,
+      "salary": 3039039
+    }
+  }
+]

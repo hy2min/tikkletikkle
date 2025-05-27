@@ -1,0 +1,552 @@
+[
+  {
+    "model": "products.depositoptions",
+    "pk": 3000,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 3.9,
+      "intr_rate2": 5.07,
+      "save_trm": 6,
+      "product": 1000
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3001,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.33,
+      "intr_rate2": 4.68,
+      "save_trm": 12,
+      "product": 1001
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3002,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.6,
+      "intr_rate2": 2.74,
+      "save_trm": 6,
+      "product": 1002
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3003,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.93,
+      "intr_rate2": 5.21,
+      "save_trm": 24,
+      "product": 1003
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3004,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.44,
+      "intr_rate2": 4.38,
+      "save_trm": 24,
+      "product": 1004
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3005,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 4.87,
+      "intr_rate2": 5.38,
+      "save_trm": 6,
+      "product": 1005
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3006,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.36,
+      "intr_rate2": 2.81,
+      "save_trm": 24,
+      "product": 1006
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3007,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.16,
+      "intr_rate2": 5.21,
+      "save_trm": 36,
+      "product": 1007
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3008,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 5.0,
+      "intr_rate2": 4.15,
+      "save_trm": 24,
+      "product": 1008
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3009,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 2.75,
+      "intr_rate2": 5.47,
+      "save_trm": 12,
+      "product": 1009
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3010,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.4,
+      "intr_rate2": 2.94,
+      "save_trm": 12,
+      "product": 1010
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3011,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 4.78,
+      "intr_rate2": 5.1,
+      "save_trm": 36,
+      "product": 1011
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3012,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.23,
+      "intr_rate2": 3.42,
+      "save_trm": 24,
+      "product": 1012
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3013,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 2.31,
+      "intr_rate2": 5.27,
+      "save_trm": 36,
+      "product": 1013
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3014,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 4.05,
+      "intr_rate2": 3.04,
+      "save_trm": 36,
+      "product": 1014
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3015,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 3.04,
+      "intr_rate2": 3.68,
+      "save_trm": 6,
+      "product": 1015
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3016,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 2.05,
+      "intr_rate2": 3.04,
+      "save_trm": 6,
+      "product": 1016
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3017,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.13,
+      "intr_rate2": 5.32,
+      "save_trm": 12,
+      "product": 1017
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3018,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.25,
+      "intr_rate2": 3.57,
+      "save_trm": 6,
+      "product": 1018
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3019,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 2.85,
+      "intr_rate2": 2.88,
+      "save_trm": 24,
+      "product": 1019
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3020,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.54,
+      "intr_rate2": 4.13,
+      "save_trm": 12,
+      "product": 1020
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3021,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 4.57,
+      "intr_rate2": 3.43,
+      "save_trm": 24,
+      "product": 1021
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3022,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 4.52,
+      "intr_rate2": 4.69,
+      "save_trm": 6,
+      "product": 1022
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3023,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 1.32,
+      "intr_rate2": 5.25,
+      "save_trm": 12,
+      "product": 1023
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3024,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 2.19,
+      "intr_rate2": 3.57,
+      "save_trm": 6,
+      "product": 1024
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3025,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 2.76,
+      "intr_rate2": 5.41,
+      "save_trm": 6,
+      "product": 1025
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3026,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.25,
+      "intr_rate2": 1.81,
+      "save_trm": 12,
+      "product": 1026
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3027,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.81,
+      "intr_rate2": 2.56,
+      "save_trm": 24,
+      "product": 1027
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3028,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 4.45,
+      "intr_rate2": 5.43,
+      "save_trm": 24,
+      "product": 1028
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3029,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 4.25,
+      "intr_rate2": 4.16,
+      "save_trm": 6,
+      "product": 1029
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3030,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 4.83,
+      "intr_rate2": 4.0,
+      "save_trm": 12,
+      "product": 1030
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3031,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 2.35,
+      "intr_rate2": 2.51,
+      "save_trm": 24,
+      "product": 1031
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3032,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 2.4,
+      "intr_rate2": 4.89,
+      "save_trm": 12,
+      "product": 1032
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3033,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.2,
+      "intr_rate2": 3.89,
+      "save_trm": 12,
+      "product": 1033
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3034,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.62,
+      "intr_rate2": 3.64,
+      "save_trm": 24,
+      "product": 1034
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3035,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.48,
+      "intr_rate2": 2.76,
+      "save_trm": 6,
+      "product": 1035
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3036,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 3.62,
+      "intr_rate2": 3.58,
+      "save_trm": 6,
+      "product": 1036
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3037,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 1.88,
+      "intr_rate2": 3.73,
+      "save_trm": 12,
+      "product": 1037
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3038,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 4.66,
+      "intr_rate2": 4.16,
+      "save_trm": 36,
+      "product": 1038
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3039,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 1.28,
+      "intr_rate2": 3.88,
+      "save_trm": 36,
+      "product": 1039
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3040,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 1.19,
+      "intr_rate2": 2.57,
+      "save_trm": 6,
+      "product": 1040
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3041,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 4.91,
+      "intr_rate2": 2.79,
+      "save_trm": 12,
+      "product": 1041
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3042,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 3.32,
+      "intr_rate2": 3.99,
+      "save_trm": 24,
+      "product": 1042
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3043,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 1.31,
+      "intr_rate2": 2.84,
+      "save_trm": 6,
+      "product": 1043
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3044,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 3.77,
+      "intr_rate2": 3.88,
+      "save_trm": 24,
+      "product": 1044
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3045,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 1.17,
+      "intr_rate2": 3.36,
+      "save_trm": 12,
+      "product": 1045
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3046,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 2.8,
+      "intr_rate2": 4.89,
+      "save_trm": 6,
+      "product": 1046
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3047,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 2.3,
+      "intr_rate2": 1.69,
+      "save_trm": 24,
+      "product": 1047
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3048,
+    "fields": {
+      "intr_rate_type": "복리",
+      "intr_rate": 4.9,
+      "intr_rate2": 4.93,
+      "save_trm": 12,
+      "product": 1048
+    }
+  },
+  {
+    "model": "products.depositoptions",
+    "pk": 3049,
+    "fields": {
+      "intr_rate_type": "단리",
+      "intr_rate": 4.95,
+      "intr_rate2": 2.92,
+      "save_trm": 6,
+      "product": 1049
+    }
+  }
+]
