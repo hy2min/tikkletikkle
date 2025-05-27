@@ -68,11 +68,15 @@ npm run dev
 <img src="https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white"/>
 
 ---
+## 🧭 와이어프레임
 
+![와이어프레임](images/userflow.png)
+
+---
 ## 🖥️ 서버 아키텍처 구성
     
  -  **EC2**: 클라우드 서버 호스팅  
- - **Nginx**: 정적 파일 서빙 및 리버스 프록시  
+ - **Nginx**: 정적 파일 서빙   
  - **Docker**: 컨테이너 기반 배포  
  - **Gunicorn**: Django WSGI 애플리케이션 실행
  
@@ -85,6 +89,7 @@ npm run dev
 ![ERD](images/erd.png)
 
 ---
+
 
 ## 📂 API 
 
@@ -207,6 +212,11 @@ npm run dev
 ---
 
 ## 🧪 트러블슈팅 및 회고
+
+### 🔧 API 키 노출 (.env 파일)
+
+- **문제**: Vue 빌드 시 `.env`에 직접 작성한 API 키가 `dist` 결과물에 포함되어 공개 노출됨  
+- **배운 점**: 프론트엔드 환경변수는 빌드 시 정적으로 포함되므로, 민감 정보는 반드시 백엔드에서 관리해야 함
 
 ### 🔧 CORS 정책 문제 (배포 시)
 
